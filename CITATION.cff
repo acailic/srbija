@@ -1,0 +1,20 @@
+# Upstream: the workflow and code are adapted from zahT3/china
+# (https://github.com/zahT3/china, MIT code / CC BY 4.0, Copyright (c) 2026 zahT3).
+# The arc-as-horizon cutting approach follows Anthropic's Claude Opus 5.5
+# launch film, as the upstream credits it. `license:` names only the code
+# licence: prompts and docs are CC BY 4.0 and the film is CC BY-NC 4.0; see the README.
+cff-version: 1.2.0
+message: "If you use this workflow or code, cite it."
+title: "Srbija: a short film about Serbia made with a coding agent"
+type: software
+authors:
+  - family-names: Ilic
+    given-names: Aleksandar
+repository-code: "https://github.com/acailic/srbija"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-29"
+abstract: >-
+  Code, prompts and working notes for "Srbija", a short film about Serbia made
+  by a coding agent under the author's judgment, in which the arc in every shot
+  crests on one line at 50.5% of the frame height and every cut is a hard cut.

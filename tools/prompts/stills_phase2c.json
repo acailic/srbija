@@ -1,0 +1,52 @@
+{
+ "gusle_a": {
+  "prompt": "Close-up photograph of a Serbian gusle, the single-string bowed folk instrument, leaning against a dark wool cloth on a wooden table, long lens. The instrument's carved wooden head rises in a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, with the bow resting across the strings. Dark background above, warm side light. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "gusle_b": {
+  "prompt": "Close-up photograph of a Serbian gusle, the single-string bowed folk instrument, leaning against a dark wool cloth on a wooden table, three-quarter view, slightly wider. The instrument's carved wooden head rises in a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, with the bow resting across the strings. Dark background above, warm side light. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kolac_a": {
+  "prompt": "Photograph of a slavski kolač, the round ceremonial Orthodox bread, on a white linen cloth with a wheat sheaf and a candle beside it, seen from a low angle so that the loaf's domed top forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Warm kitchen light, dark background above. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kolac_b": {
+  "prompt": "Photograph of a slavski kolač, the round ceremonial Orthodox bread, on a white linen cloth with a wheat sheaf and a candle beside it, seen from a slightly higher angle so that the loaf's domed top forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Warm kitchen light, dark background above. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "ajvar_a": {
+  "prompt": "Photograph of a harvest table with a mound of roasted red peppers being prepared for ajvar, long lens and low: the mound's top forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Hands may appear only as distant silhouettes at the edges. Warm autumn light, dark background above. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "ajvar_b": {
+  "prompt": "Photograph of a harvest table with a mound of roasted red peppers being prepared for ajvar, three-quarter view, slightly wider and low: the mound's top forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Hands may appear only as distant silhouettes at the edges. Warm autumn light, dark background above. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kosarka_a": {
+  "prompt": "Night photograph of a basketball court in a Serbian city, long lens: a basketball at the top of a clear arc drawn by its trajectory, the arc's apex near the vertical centre of the image, spanning most of the frame width, unobstructed; the hoop and backboard lower right, the court below, dark sky above. No people. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kosarka_b": {
+  "prompt": "Night photograph of a basketball court in a Serbian city, three-quarter view, slightly wider: a basketball at the top of a clear arc drawn by its trajectory, the arc's apex near the vertical centre of the image, spanning most of the frame width, unobstructed; the hoop and backboard lower right, the court below, dark sky above. No people. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "psenica_a": {
+  "prompt": "Noon photograph of a Vojvodina wheat field from a low viewpoint, the horizon crossing the whole frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a very gentle arc, golden wheat below, a deep blue summer sky above. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "psenica_b": {
+  "prompt": "Noon photograph of a Vojvodina wheat field from a low viewpoint, the horizon crossing the whole frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a very gentle arc, golden wheat below, a deep blue summer sky above. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ }
+}
