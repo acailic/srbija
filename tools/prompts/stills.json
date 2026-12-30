@@ -1,0 +1,77 @@
+{
+ "uvac": {
+  "prompt": "Aerial photograph of the Uvac river meanders in western Serbia at dawn. The river makes one broad loop: its outer bank draws a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Inside the curve lies still water; beyond it, pale serpentinite cliffs and dark pine slopes. Thin mist rests low in the bends and never crosses the curve, whose bank stays a crisp edge. Soft pink-gold light. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2560x1440"
+ },
+ "zezelj": {
+  "prompt": "Blue-hour photograph of the Žeželj bridge in Novi Sad, long-lens three-quarter view from the Danube quay, so its two shallow steel tied arches nest one inside the other and read together as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. The dark steel top chord is the crisp edge of the curve; above it a luminous blue sky, below it the deck, thin hangers and dark water. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no vehicles, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2560x1440"
+ },
+ "tesla": {
+  "prompt": "Photograph of a Tesla coil in a dark laboratory. The toroid sits low at the left, a grounded copper rod low at the right; between them one electric arc leaps in a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. The arc is a white-hot core inside a thick soft violet plasma glow, smooth, continuous, unbranched. Below the curve the coil's windings glow faintly purple; above it, blackness. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2560x1440"
+ },
+ "sava_dome": {
+  "prompt": "Long-lens photograph of the Temple of Saint Sava in Belgrade, seen from Karađorđe park, framed close on the great dome: its curved copper-grey roof forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, with a small gold cross at the summit. Above the curve a luminous pale sky; below it the drum with its arched windows. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no birds, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "derdap": {
+  "prompt": "Long-lens morning photograph of the Đerdap gorge, seen from high on the Serbian bank above the Danube. One long cliff ridge spans the whole frame; its forested skyline of grey limestone crags forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Above the ridge a pale, clean sky; below it the Danube, with morning haze resting on the water and never touching the ridge. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no boats, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "sargan": {
+  "prompt": "Long-lens photograph of the Šargan Eight narrow-gauge railway at Mokra Gora from the opposite hillside. The curving track on its stone embankment sweeps across the whole frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; the light band of ballast on the wall is the crisp edge. A black steam locomotive follows the lower stretch of the loop beneath the curve, its white steam drifting low. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "golubac": {
+  "prompt": "Golden-hour photograph of Golubac fortress on the Danube, long-lens from the river. The rock above the water rises in a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a crisp dark silhouette of stone and rock, with low slender towers standing along it and rising only a little above it. Above the curve a warm luminous sky; below it the wide Danube carrying gold light. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No boats, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "fruska": {
+  "prompt": "Golden-hour photograph of the Fruška Gora vineyard hills in Vojvodina, long-lens. One broad rounded hill fills the frame; its skyline is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Neat rows of vines run down its sunlit slopes in warm autumn colours. One tiny human silhouette walks along the ridge a little right of the apex; only distant silhouettes. Above the ridge, a calm pale gold sky. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "confluence": {
+  "prompt": "High aerial photograph of the confluence of the Sava and the Danube at Belgrade. The Danube swings round one broad bend: its far bank is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Below the curve, the lighter grey-green Sava water slides along the inside of the bend beside the darker Danube water; above the curve, the dark land and trees of the city. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No boats, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "plain": {
+  "prompt": "Dusk photograph of the Vojvodina plain, from a low viewpoint among endless flat fields of ripe wheat and sunflowers. The horizon crosses the whole frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a very gentle arc, dark field below, luminous sky above. Above, a huge calm sky in soft amber, rose and pale blue with no clouds near the horizon. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2560x1440"
+ },
+ "tara": {
+  "prompt": "Late-afternoon photograph of the Tara mountain ridge in western Serbia, long-lens from across a valley. One long ridge spans the whole frame; its skyline, lined with small pines in silhouette, forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Below the ridge, white mist fills the valleys without touching the crest; above it, a calm, empty pale sky. Warm low light on the rock. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "subotica": {
+  "prompt": "Photograph inside the Subotica synagogue, looking up at the great Art Nouveau dome. The painted dome fills the upper part of the frame; its lower rim, where the blue and gold dome meets the pale drum wall, crosses the frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Tulip and peacock-feather ornaments in soft colours; shafts of sunlight fall from high windows below the curve. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kopaonik": {
+  "prompt": "Dusk photograph of the Kopaonik mountain ridge, long-lens from across a valley. One long ridge spans the whole frame; its rocky skyline, with small pines along the crest, forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. The last warm light touches the peaks; the valleys below lie in blue shadow with low mist that never reaches the crest; above, a calm deep-blue sky. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "petrovaradin": {
+  "prompt": "Golden-hour photograph of the Petrovaradin fortress in Novi Sad, long-lens from the Danube quay on the city side, framed so that the hill with its ramparts rises as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a crisp dark silhouette of the long upper wall, with the clock tower rising only a little above it. Above the curve a warm luminous sky; below it the fortress's lower terraces and the Danube carrying gold light. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No boats, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "studenica": {
+  "prompt": "Golden-hour photograph of the Studenica monastery church in Serbia, long lens from the meadow across the river, framed so that its white marble dome forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, with a small cross at the summit. Above the curve a warm luminous sky; below it the white marble walls and arched windows of the church. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no birds, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ }
+}
