@@ -12,8 +12,8 @@ authors:
     given-names: Aleksandar
 repository-code: "https://github.com/acailic/srbija"
 license: MIT
-version: "0.1.0"
-date-released: "2026-12-29"
+version: "3.12"
+date-released: "2026-12-30"
 abstract: >-
   Code, prompts and working notes for "Srbija", a short film about Serbia made
   by a coding agent under the author's judgment, in which the arc in every shot

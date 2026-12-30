@@ -2,7 +2,7 @@
 
 *Srbija* is a short film about Serbia. In every shot a convex arc crests on one line, at 50.5 % of the frame height; every cut is a hard cut, so the eye follows that line through the film. Author: Aleksandar Ilic (`@acailic`).
 
-This tutorial and the code record the pilot, versions r1 to r3, made on 2026-12-29 with a coding agent under the author's judgment; the cut-off is r3 as muxed at 19:12, and what came after is only named. Every number is followed by the file it comes from; *re-run* marks what was run again for this tutorial on the files as they stand. What has to be regenerated is in [EXCLUDED.md](../EXCLUDED.md); the general workflow is [docs/general-workflow.md](../general-workflow.md); every shot of r3 is in [shots.md](shots.md).
+This tutorial and the code record the pilot, versions r1 to r3, made on 2026-12-29 with a coding agent under the author's judgment; the cut-off is r3 as muxed at 19:12, and what came after is only named. Every number is followed by the file it comes from; *re-run* marks what was run again for this tutorial on the files as they stand. What has to be regenerated is in [EXCLUDED.md](../EXCLUDED.md); the general workflow is [docs/general-workflow.md](general-workflow.md); every shot of r3 is in [shots.md](shots.md).
 
 ## The film as it stands (r3)
 
