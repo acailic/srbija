@@ -1,0 +1,72 @@
+{
+ "zezelj": {
+  "prompt": "Very slow push-in along the bridge toward the twin steel arches; the Danube shimmers with soft ripples and faint lamp reflections. Nothing else moves: the steel arches, the hangers, the deck and the far bank stay perfectly still and keep their exact shape and position. Keep the first frame: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/zezelj.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "tesla": {
+  "prompt": "The single bright electric arc flickers and dances between the toroid and the ground rod, but keeps its overall high arch shape, position and height; the faint violet plasma glow pulses softly, lighting the dark laboratory. The coil, the rod and the camera stay locked and still: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/tesla.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "derdap": {
+  "prompt": "Slow lateral drift along the cliff face: morning haze drifts slowly over the Danube far below, the water glitters, and thin mist slides between the crags. The forest, the ridge and its skyline stay perfectly still and crisp, keeping their exact shape. The sky is unchanged: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/derdap.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "confluence": {
+  "prompt": "Slow aerial drift forward over the rivers: the two water textures flow gently downstream, the lighter Sava water sliding beside the darker Danube water, small ripples moving on the surface. The far bank, the bend and the horizon stay locked and still, keeping their exact shape: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/confluence.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "plain": {
+  "prompt": "A slow wind moves across the field: the ripe wheat and the sunflower heads in the foreground sway gently and continuously, the sunflower turns its head very slightly; high thin clouds drift slowly across the sky; the horizon line stays exactly where it is. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut, no morphing. Keep every detail of the first frame.",
+  "first": "gen/first/plain.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "drina": {
+  "prompt": "Slow morning mist drifts across the river and around the rock; the water surface ripples gently; the little house on the rock stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut, no morphing. Keep every detail of the first frame.",
+  "first": "gen/first/drina.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "loncar": {
+  "prompt": "The potter's hands shape the clay as the wheel turns slowly and steadily; the clay rises and wobbles slightly under the fingers; the camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Hands only, no face. Keep every detail of the first frame.",
+  "first": "gen/first/loncar.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "orao": {
+  "prompt": "The griffon vulture glides slowly forward, wings almost still with tiny adjustments, banking very slightly; mist drifts in the valley far below. The camera is locked off: no camera movement, no zoom, no pan, no cut. Keep every detail of the first frame.",
+  "first": "gen/first/orao.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "kolo": {
+  "prompt": "The dancers in silhouette sway gently to the rhythm, hands joined, taking small slow steps; their skirts move a little; the sky behind them is calm. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Keep every detail of the first frame.",
+  "first": "gen/first/kolo.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "exit": {
+  "prompt": "The stage lights sweep slowly across the night sky in gentle arcs, the crowd's lights twinkle, the Danube reflects the colours; the camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Keep every detail of the first frame.",
+  "first": "gen/first/exit.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ }
+}
