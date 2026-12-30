@@ -76,10 +76,6 @@ the measured rules of the reference are in `docs/tutorial.md`.
 19. Provider facts: Model Studio's token plan has a monthly video quota (reset on the 1st); `qwen-image` is not a model
     id on our workspace (`qwen-image-3.0-pro` is); the OpenRouter catalog price is an estimate — `usage.cost` is the truth.
 20. Ten concurrent subagents hit the provider's rate limit; four to five at a time was reliable.
-22. Not every shot earns its 16 frames. Asked to delete what is not interesting, the two that went were the two the gate
-    had been reporting all along: Drina (a dark mound with a hut — no event, no river) and the forge (luma 22, a code
-    effect). Rule of thumb: a shot the gate calls *dark* and that has no readable event goes; its slot goes to a real arc
-    (the forge's to the basketball's trail).
 21. "Somehow it doesn't follow" (the author, on the text) was two bugs, not taste: `screen_arc(shot)` had no frame, so
     the word sat on the shot's *first-frame* arc while the picture got its `dy→dy_end`, `vpush`, `zoom`, `drift` and
     `punch`; and the first frames of Tara, Kopaonik, Petrovaradin (and the title's plain) had no `lock.json` entry, so
@@ -87,6 +83,10 @@ the measured rules of the reference are in `docs/tutorial.md`.
     the shot's own affine at every frame (`screen_arc(sh, k)`, `screen_gain`), and `--first` writes each first frame's
     arc exactly instead of leaving it to the detector (`study/text-follow.jpg`: the four word shots at start, middle, end). A clip generated from an old, over-zoomed first frame still shows
     its crest where the old framing put it (Kopaonik: summit at 0.30 instead of 0.505) — only regeneration fixes that.
+22. Not every shot earns its 16 frames. Asked to delete what is not interesting, the two that went were the two the gate
+    had been reporting all along: Drina (a dark mound with a hut — no event, no river) and the forge (luma 22, a code
+    effect). Rule of thumb: a shot the gate calls *dark* and that has no readable event goes; its slot goes to a real arc
+    (the forge's to the basketball's trail).
 
 ## The author's taste, as learned
 

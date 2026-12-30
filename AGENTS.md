@@ -1,6 +1,6 @@
 # AGENTS.md: making "Srbija"
 
-These instructions are for the AI agent (Claude Code, Codex, Qoder) working in this repository. The goal is a Serbian analog of zahT3's 24-second film *China*: every shot carries a convex arc whose apex lands at 50.5% of the frame height ("the arc is the horizon"), every cut is a hard cut, 1920×1080 at 24 fps. The pilot is 14 shots, 264 frames, 11 s; the full film will be 36 shots, 576 frames, 24 s.
+These instructions are for the AI agent (Claude Code, Codex, Qoder) working in this repository. The goal is a Serbian analog of zahT3's 24-second film *China*: every shot carries a convex arc whose apex lands at 50.5% of the frame height ("the arc is the horizon"), every cut is a hard cut, 1920×1080 at 24 fps. The pilot is 14 shots, 264 frames, 11 s; the full film is 36 shots, 576 frames, 24 s. The released film is the 12-second cut, `cuts/cut_dyn12.py`: 14 shots, 292 frames. The pipeline below documents the pilot, and every later cut was made with the same steps.
 
 Generated assets are not in the repo; everything is regenerated and will differ from any earlier version, so every asset-tuned parameter must be re-measured.
 
@@ -17,8 +17,8 @@ The command lines below are the contract between the scripts. If a script's head
 9. **Keep attribution.** The end credit is `CREDIT = "@acailic"` until the author confirms the handle. The README credits zahT3's *China* for the workflow and code, and Anthropic's Opus 5.5 launch film for the cutting approach and the arc-as-horizon idea. The tagline words are our own; never copy *There's / more to / discover*.
 10. **Watching and listening belong to the author.** You cannot watch at normal speed with sound, and you cannot hear. At every **STOP**, hand over the image or the numbers and wait for an answer.
 11. **When the author describes a feeling, measure first.** Measure how the reference achieves it, explain the mechanism in numbers, and only then change anything. Don't add the effect literally.
-13. **Every shot must be read at a glance — the readability gate.** Before a render reaches the author, run `python3 analysis/readability.py out/<name>-silent.mp4 --cut <cut> --sheet study/readability-<cut>.jpg` and look at the sheet yourself: a clip must start on the composition of its first frame (not an abstract close-up), a Blender or frames shot must keep the whole object in frame (nothing cut at the bottom or the sides), and a dark shot must still show its subject. Born from two shots the author could not read (the potter's clay close-up, the cropped rakija glass). Fix the shot (different start frame, camera further back, another plate) before the author watches.
 12. **Pick subjects that already have the arc.** Don't force the shape with prompts: a landscape bent into a dome looks fake, and a line left to wander becomes a slope that cannot hand over at the cut. Silhouettes only, no recognisable faces.
+13. **Every shot must be read at a glance — the readability gate.** Before a render reaches the author, run `python3 analysis/readability.py out/<name>-silent.mp4 --cut <cut> --sheet study/readability-<cut>.jpg` and look at the sheet yourself: a clip must start on the composition of its first frame (not an abstract close-up), a Blender or frames shot must keep the whole object in frame (nothing cut at the bottom or the sides), and a dark shot must still show its subject. Born from two shots the author could not read (the potter's clay close-up, the cropped rakija glass). Fix the shot (different start frame, camera further back, another plate) before the author watches.
 
 ## Repository and environment
 
@@ -45,9 +45,8 @@ Shots (start + length): 1 Uvac meanders 0+18 · 2 Žeželj bridge 18+18 · 3 Tes
    python3 -c "import sys; sys.path.insert(0, 'cuts'); import cut; [print(r['shot'],r['start'],r['frames'],r['kind'],r.get('plate'),r.get('clip'),r.get('src')) for r in cut.schedule()]"
    ```
 2. **Blender bowl reference.** One frame of the Zlakusa bowl; the rim is the arc. Check that the rim is convex with its apex near the middle of the width.
-   ```bash
-   blender -b --factory-startup --python blender/hero.py -- study/hero_ref 1   # -> study/hero_ref/0000.png
-   ```
+   The bowl left the film in r2 and `blender/hero.py` is not in the repository: skip this step and step 9 unless you write a scene of your own (`blender/rakija.py` is a working example).
+3. **Plate candidates.** Two per subject, quoted first.
    ```bash
    python3 tools/dashscope.py quote tools/prompts/stills_candidates.json plates   # free: all 26 candidates
    python3 tools/dashscope.py image tools/prompts/stills_candidates.json plates <names…> --yes
@@ -72,6 +71,7 @@ Shots (start + length): 1 Uvac meanders 0+18 · 2 Žeželj bridge 18+18 · 3 Tes
    ```
    The first frame's arc is written to `lock.json` by this step (the plate's arc through the same affine, never detected: on a first frame the detector flips to a shoulder). A video shot without a lock entry gets no arc and its word falls back to the middle of the frame — `screen_arc(shot)` returning None is a bug, not a style.
    **STOP:** all first frames.
+7. **Clips.** Generate each video shot from its first frame, quoted first.
    ```bash
    python3 tools/dashscope.py quote tools/prompts/videos.json gen/video <clips…>
    python3 tools/dashscope.py video tools/prompts/videos.json gen/video <clips…> --resolution 720P --yes
@@ -81,10 +81,7 @@ Shots (start + length): 1 Uvac meanders 0+18 · 2 Žeželj bridge 18+18 · 3 Tes
    python3 analysis/cadence.py gen/video/<clip>.mp4
    python3 tools/clipcheck.py <clip>
    ```
-9. **Blender hero (shot 8).** 20 frames of the slow turn.
-   ```bash
-   blender -b --factory-startup --python blender/hero.py -- blender/hero_frames 20
-   ```
+9. **Blender hero (shot 8).** Historical, see step 2: 20 frames of the slow turn, written to `blender/hero_frames/`.
 10. **Retune and sheet.** Tune `cuts/cut_r1.py` against the new assets: `inp` (clip frame the shot starts on), `vz` (zoom about the anchor), `dy` (per-frame shot shift), `vpush` (slow push), and `dc`, `xv`, `sag`, `smax` for stills and code shots. Then the sheet: one frame from the middle of each shot, the 50.5% scale on the left.
     ```bash
     python3 engine/render.py --cut cut_r1 --sheet 9 27 44 60 77 94 110 128 147 165 186 208 228 251   # -> study/<cut>-sheet.jpg
@@ -114,7 +111,7 @@ The agent measures these itself. The author judges the picks, the lock, the firs
   ```bash
   ffprobe -v error -select_streams v -count_frames -show_entries stream=width,height,r_frame_rate,nb_read_frames -of csv=p=0 out/r1-silent.mp4
   ```
-- Every shot's apex at 0.505H ± 0.01H: `python3 analysis/arccheck.py out/r1-silent.mp4` prints the apex per shot and fails outside the band. Also by eye: `study/lock.jpg` (plates), `study/clip-*.jpg` (clips), `study/sheet.jpg` (the film).
+- Every shot's apex at 0.505H ± 0.01H: `python3 analysis/arccheck.py out/r1-silent.mp4` prints the apex per shot and fails outside the band. Also by eye: `study/lock.jpg` (plates), `study/clip-*.jpg` (clips), `study/<cut>-sheet.jpg` (the film).
 - No judder: `python3 analysis/cadence.py <clip>` on every retimed clip; phase ratio 0.9–1.1.
 - Loudness: `ffmpeg -i out/Srbija-r1.mp4 -af loudnorm=print_format=json -f null -` gives −14.8 LUFS ± 0.3 integrated and true peak ≤ −1.3 dBTP.
 - `out/timeline-r1.json`: the 14 shot starts match `cut_r1.schedule()`.

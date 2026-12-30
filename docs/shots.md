@@ -1,6 +1,6 @@
 # Per-shot list (r3)
 
-Every shot of `cuts/cut_r3.py` as it is rendered: what is on screen, which files `engine/render.py` opens for it, how the material was made, and where its apex measured. Frame numbers are at 24 fps, start inclusive; lengths come from `cut_r3.schedule()` (14 rows, `END` 284). The making-of behind each column is [tutorial.md](tutorial.md); the general workflow is [../general-workflow.md](../general-workflow.md).
+Every shot of `cuts/cut_r3.py` as it is rendered: what is on screen, which files `engine/render.py` opens for it, how the material was made, and where its apex measured. Frame numbers are at 24 fps, start inclusive; lengths come from `cut_r3.schedule()` (14 rows, `END` 284). The making-of behind each column is [tutorial.md](tutorial.md); the general workflow is [general-workflow.md](general-workflow.md).
 
 - **Plate** is `plates/<name>.png` without the extension; its arc comes from `lock.json`. "Pick" names the candidate the plate is (`<name>_a` or `<name>_b` in `tools/prompts/stills_candidates.json`; both candidates of a subject share one prompt).
 - **Model**: plates are Qwen-Image 3.0 Pro on Alibaba Cloud Model Studio through `tools/dashscope.py` (the id `qwen-image` is sent as `qwen-image-3.0-pro`); clips are Wan 3.0 image-to-video, 720P, 5 s, from `tools/prompts/videos.json`.

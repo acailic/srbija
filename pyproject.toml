@@ -2,8 +2,8 @@
 # Blender 5.1.2 are external. See setup_wizard.sh.
 [project]
 name = "srbija"
-version = "0.1.0"
-description = "Remake of the workflow behind zahT3's 'China' promo film, for Serbia; stills and clips through Alibaba Cloud Model Studio and OpenRouter (tools/)."
+version = "3.13.0"
+description = "A short film about Serbia made with a coding agent: arc lock, renderer, generation tools and score."
 requires-python = "==3.11.*"
 dependencies = [
   # Same pins as the reference requirements.txt (author's machine, 2026-12-04).
