@@ -1,68 +1,97 @@
 # Srbija
 
-**A short film about Serbia, made by a coding agent. The author judges; the agent measures, writes, prompts, generates, renders and arranges the score.**
+**A 12-second film about Serbia, made by a coding agent and judged by one person.**
 
 English | [Srpski](README.sr.md)
 
-<img src="docs/preview.gif" alt="Srbija, the 12-second cut, silent preview" width="480">
+[![Srbija, the 12-second cut (silent preview; click for the film with sound)](docs/preview.gif)](https://github.com/acailic/srbija/releases/latest)
 
-**Watch.** The film is released, not committed: *Srbija*, the 12-second cut with its score, is [release v3.13](https://github.com/acailic/srbija/releases/tag/v3.10) — a 1080p and a 720p file, CC BY-NC 4.0, with notes on what changed. The earlier cuts sit beside it on [Releases](https://github.com/acailic/srbija/releases): one second a shot (v3.7), the 24-second full film (v1.1) and the 8-second cut (v3.0), each with its own notes.
+**[Watch the film with sound](https://github.com/acailic/srbija/releases/latest)** (1080p and 720p MP4) · [How it was made](docs/general-workflow.md) · [What we learned](LESSONS.md)
 
-The rule of the film: every shot carries a convex arc, and its apex lands on the same line, at 50.5 % of the frame height — the arc is the horizon. Every cut is a hard cut, so the arc of one shot hands over to the arc of the next, and the tagline *Tek / se / otkriva* rides on the arc of its shot. Fourteen shots, every one in real motion: Uvac's meanders, the Šargan loop, Studenica's dome, Golubac, a glass of rakija, the kolo, the Žeželj bridge, a basketball drawing the arc in light, Tesla's arc, a painting wash, the plain under the title, Tara, Kopaonik, Petrovaradin.
+## The idea
 
-## The cuts
+Every shot carries a convex arc, and the top of that arc is placed on the same line, at 50.5% of the frame height. Every cut is a hard cut, so the arc of one shot hands over to the arc of the next: the arc is the horizon. The tagline, *Tek se otkriva* ("only now being discovered"), rides on the arcs of the last three shots.
 
-The 12-second cut is the film (the author: shorter and dynamic, every shot readable at a glance). The one-second cut holds each shot for a second, EXIT included; the full film was the first complete version, stills with atmosphere among the moving shots; the 8-second cut was the first all-motion cut, and the author found it too fast. Every version is on [GitHub Releases](https://github.com/acailic/srbija/releases) with its notes; film and contact sheets are CC BY-NC 4.0.
+Fourteen shots, in order: the Uvac meanders, the Šargan railway loop, the dome of Studenica, Golubac fortress, a glass of rakija, the kolo, the Žeželj bridge, a basketball shot, Tesla's arc, a Nadežda Petrović landscape, the Vojvodina plain, Tara, Kopaonik and Petrovaradin.
 
-## About
+![Contact sheet of the 12-second cut: 36 frames in order](docs/contact-sheet.jpg)
 
-*Srbija* is 1920×1080 at 24 fps, made by a coding agent. The author only judges: says what he wants, picks the candidates, watches, approves every expense, listens and signs off. The agent does everything else: it measures the reference films, writes the prompts and the code, calls the generation models, renders, and arranges the score. A pilot of 14 shots, 11 seconds came first; then the full film of 36 shots, 24 seconds, and the 12-second all-motion cut of 14 shots, which is the film (the author: shorter and dynamic, every shot readable at a glance).
+## At a glance
 
-## Where to start
-
-- [AGENTS.md](AGENTS.md): instructions for an agent — thirteen rules, the pipeline with its stops, acceptance commands and costs.
-- [LESSONS.md](LESSONS.md): what the project learned, in 22 numbered rules with the file each lives in.
-- [docs/workflow-log.md](docs/workflow-log.md): decisions, environment, one line per version, and what everything cost.
-- [EXCLUDED.md](EXCLUDED.md): what is deliberately not in the repository and how it comes back.
-- Licences: [LICENSE](LICENSE) (code, MIT), [LICENSE-DOCS.md](LICENSE-DOCS.md) (prompts and docs, CC BY 4.0), [LICENSE-FILM.md](LICENSE-FILM.md) (film, CC BY-NC 4.0).
-
-## How it's made
-
-- Stills: Qwen-Image on Alibaba Cloud Model Studio and Gemini image models on OpenRouter, two candidates per subject, the author picks; plates with a high apex are extended with sky by code so no shot zooms past 1.3×.
-- Video: Veo 3.1 lite through OpenRouter (720p, native 24 fps) and Wan 3.0 on Model Studio (resampled to 24 fps by code), every clip generated from an arc-locked first frame the renderer made; a readability gate compares each clip's first frame with it.
-- Text and code animation: the title and the tagline words are set in Baskerville by `engine/lettering.py`, bent on the arc, lit from the crest outward, their ink tinted by the plate; the painting wash is drawn by Python.
-- Score: Lyria (via OpenRouter) generates solo takes, one instrument at a time — frula, church bell, gusle (tapan, trumpet, violin were tried and left out: the author wants no drumming); `audio/score.py` plays the flute's own phrase as the line over a quiet gusle bed, one bell at 5.5 s, resolving on the tonic under the tagline.
-- Assembly: `engine/render.py` and ffmpeg, hard cuts, a print of our own, crf 14, bt709.
-
-## Reproduce
-
-Open this repository with an agent (Qoder, Claude Code, Codex) and say "follow AGENTS.md". The agent quotes before every expense and stops wherever a person has to watch or listen. You need keys for Alibaba Cloud Model Studio and OpenRouter (`OPENROUTER_API_KEY`), Python 3.11, ffmpeg and Blender 5.1.2. The generated material (plates, clips, instrument takes) is not in the repo, so a rebuild will look and sound different, and every asset-tuned parameter has to be measured again.
-
-## Repository layout
-
-| Path | What it is |
+| | |
 |---|---|
-| `AGENTS.md` | Instructions for an agent to rebuild the film |
-| `docs/workflow-log.md` | Decisions, environment, one line per version, costs |
-| `engine/` | The film's engine: the renderer (`engine/render.py`), the arc lock that measures the arc in each plate and locks its apex at 50.5% (`engine/lock.py`, writes `lock.json` at the root), the title and tagline lettering (`engine/titles.py`, `engine/lettering.py`), the code animation (`engine/render_fx.py`) and the colour grade (`engine/grade.py`) |
-| `cuts/` | Cut tables, one per version: `cuts/cut.py`, the locked pilot, and its copies `cuts/cut_r*.py`, `cuts/cut_full*.py`, `cuts/cut_short.py`, `cuts/cut_dyn*.py`; a render names one by module (`--cut cut_dyn12`) |
-| `tools/` | Generation and re-timing behind the quote gate: `tools/dashscope.py` (Model Studio), `tools/orvideo.py` and `tools/orimage.py` (OpenRouter), `tools/retime.py`, `tools/fillgaps.py`, `tools/evenspeed.py`, `tools/clipcheck.py`, `tools/wash.py`; the prompts in `tools/prompts/` and the ledger of paid calls, `tools/ledger.jsonl` |
-| `gen/` | Generated data only, not committed: first frames (`gen/first/`), clips (`gen/video/`) and re-timed frames (`gen/retimed/`) |
-| `analysis/` | Measuring arcs, cadence and judder |
-| `blender/rakija.py` | A rakija glass built by script (Blender, Cycles); replaced in v3.7 by a photoreal plate and a Veo clip, kept as the record |
-| `audio/` | Lyria prompts, onset measuring, the arrangement |
-| `docs/` | The tutorial, the per-shot lists, the music notes, the workflow log, the contact sheet |
-| `study/` | The sheets of every measurement and decision (in git): candidates, the lock, arc checks, readability gates, text and tagline comparisons |
-| `out/`, `release/` | Renders and release files (not in git) |
+| Format | 1920×1080, 24 fps, 292 frames (12.2 s), 14 shots |
+| Pictures | Qwen-Image 3.0 Pro and Gemini 3 Pro Image stills; Veo 3.1 Lite and Wan 3.0 clips |
+| Score | Solo takes by Lyria 3 (frula, gusle, one bell), arranged in Python |
+| Everything else | Python, OpenCV and ffmpeg: arc detection, framing, lettering, colour, edit |
+| Paid generation | $13.53 for every version, unused takes included ([costs](docs/workflow-log.md#costs)) |
+| Made in | Two days, 29 and 30 December 2026 |
 
-## Borrowed
+## How it works
 
-The workflow and the code are adapted from zahT3's [*China*](https://github.com/zahT3/china), the 24-second film whose open-sourced production this project follows. The cutting approach and the arc-as-horizon idea come from Anthropic's Claude Opus 5.5 launch film, as *China* credits it; no footage or sound from either film is used, and this project is not affiliated with Anthropic. The tagline words are our own.
+1. **Pick.** The agent generates two candidate stills per subject and measures the arc in each one. The author picks.
+2. **Lock.** `engine/lock.py` finds the arc; `engine/render.py` frames the shot so that its top sits on the line.
+3. **Animate.** The framed still becomes the first frame of a generated clip, so the arc survives into the motion.
+4. **Letter.** The title and the tagline are bent along the arc of their shot and follow the camera.
+5. **Score.** Solo instrument takes are cut at measured onsets and arranged by `audio/score.py`.
+6. **Check.** Scripts in `analysis/` measure arc position, readability, cadence and cuts on every render. In v3.9, 10 of 14 shots passed the ±1% arc check automatically; the other four were judged by eye.
 
-## Credit and licences
+The author has six jobs: say what he wants, pick, watch, listen, approve each expense and sign off. The agent does the rest.
 
-*Srbija* © 2026 Aleksandar Ilic. To cite this work, use [CITATION.cff](CITATION.cff).
+![The pipeline, from keys to release, with the points where the author decides](docs/workflow.svg)
 
-- Code (`.py`, `.sh`, `.toml`): [MIT](LICENSE).
-- The film and the contact sheets taken from it: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — share and adapt with credit, not for commercial use.
-- Everything else, including prompts and docs: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+## Make your own
+
+You need Python 3.11, [uv](https://docs.astral.sh/uv/), ffmpeg 9 and API keys for Alibaba Cloud Model Studio and OpenRouter. The project was built on macOS: the lettering uses system fonts from there, and on another system you choose a replacement.
+
+```bash
+git clone https://github.com/acailic/srbija.git
+cd srbija
+./setup_wizard.sh          # checks the tools, creates .venv, asks for the keys; costs nothing
+```
+
+Then open the folder in a coding agent (Claude Code, Codex, Qoder) and say `follow AGENTS.md`. The generation tools print a quote and spend nothing until they are run with `--yes`.
+
+The generated stills, clips and takes are not in git, and the models have no seed. A rebuild gives you a different film, and the values tuned to our pictures have to be measured again. [EXCLUDED.md](EXCLUDED.md) lists what is missing and how each part comes back.
+
+## Repository
+
+| Path | Contents |
+|---|---|
+| [`engine/`](engine) | Renderer, arc lock, lettering, titles, effects, colour |
+| [`cuts/`](cuts) | One cut table per version; `cut_dyn12.py` is the current film |
+| [`tools/`](tools) | Generation behind a quote gate, retiming, prompts, ledger of paid calls |
+| [`analysis/`](analysis) | Measurements and acceptance checks |
+| [`audio/`](audio) | Prompts, onset measurement, arrangement |
+| [`blender/`](blender) | A scripted rakija glass from an earlier version |
+| [`study/`](study) | Sheets behind the decisions: candidates, text, colour, readability |
+| [`docs/`](docs) | Guides, shot lists and the workflow log ([index](docs/README.md)) |
+| `gen/`, `out/` | Generated material and renders; empty in git |
+
+## Versions
+
+| Version | Cut |
+|---|---|
+| [Latest](https://github.com/acailic/srbija/releases/latest) | 12 seconds, 14 shots: the film |
+| [v3.7](https://github.com/acailic/srbija/releases/tag/v3.7) | One second per shot |
+| [v3.0](https://github.com/acailic/srbija/releases/tag/v3.0) | 8 seconds, 16 shots; the first cut with motion in every shot |
+| [v1.1](https://github.com/acailic/srbija/releases/tag/v1.1) | 24 seconds, 36 shots |
+| [v0.3-pilot](https://github.com/acailic/srbija/releases/tag/v0.3-pilot) | The pilot, 11.8 seconds, 14 shots |
+
+What changed in each one, and why, is in the [workflow log](docs/workflow-log.md).
+
+## Credits
+
+The workflow and much of the code are adapted from [*China*](https://github.com/zahT3/china) by zahT3. The cutting approach and the arc-as-horizon idea come from Anthropic's launch film for Claude Opus 5.5, as *China* credits it. No footage or sound from either film is used, and this project is not affiliated with Anthropic.
+
+The landscapes, buildings and people are generated images, not photographs of the real places. The painting is based on a public-domain work by Nadežda Petrović.
+
+## Licence
+
+© 2026 Aleksandar Ilic. To cite the project, use [CITATION.cff](CITATION.cff). To contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+| What | Licence |
+|---|---|
+| Code | [MIT](LICENSE) |
+| Prompts and documentation | [CC BY 4.0](LICENSES/DOCS.md) |
+| Film, stills and contact sheets | [CC BY-NC 4.0](LICENSES/FILM.md) |

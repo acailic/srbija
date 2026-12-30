@@ -1,10 +1,10 @@
 # Making a short film with a coding agent: the *Srbija* workflow
 
-This is the ten-step workflow of zahT3's *China* (its `docs/general-workflow.md`), rewritten from what happened while making the pilot of *Srbija* on 2026-12-29: 14 shots, 284 frames, 11.83 s, 1920×1080 at 24 fps (`cuts/cut_r3.py`, `out/r3-silent.mp4`). The steps are in the order that would have cost least in hindsight, not always the order we took. Each step ends with what *Srbija* did there, the detour and what it cost; every number comes from a file in this repository, and the making-of with all its sources is [docs/tutorial.md](docs/tutorial.md). Serbian: [docs/general-workflow.sr.md](docs/general-workflow.sr.md).
+This is the ten-step workflow of zahT3's *China* (its `docs/general-workflow.md`), rewritten from what happened while making the pilot of *Srbija* on 2026-12-29: 14 shots, 284 frames, 11.83 s, 1920×1080 at 24 fps (`cuts/cut_r3.py`, `out/r3-silent.mp4`). The steps are in the order that would have cost least in hindsight, not always the order we took. Each step ends with what *Srbija* did there, the detour and what it cost; every number comes from a file in this repository, and the making-of with all its sources is [docs/tutorial.md](tutorial.md). Serbian: [docs/general-workflow.sr.md](general-workflow.sr.md).
 
 It comes from one day and an 11.8-second pilot: one author, one agent (Qoder), with the stills, clips and instrument takes made by generation models. For another film, add or drop steps as needed.
 
-![The Srbija pipeline: fourteen stages in three rows, Prepare, Make and Finish, with the STOP gates where the author judges and the tools under each stage](docs/workflow.svg)
+![The Srbija pipeline: fourteen stages in three rows, Prepare, Make and Finish, with the STOP gates where the author judges and the tools under each stage](workflow.svg)
 
 ## Who does what
 
@@ -103,4 +103,4 @@ These are ours, adapted from *China*'s; they can go straight into the instructio
 
 ## Sources
 
-The examples and numbers come from `cuts/cut.py`, `cuts/cut_r1.py`–`cuts/cut_r3.py`, `engine/lock.py` and `lock.json`, `engine/render.py`, `engine/titles.py`, `analysis/arccheck.py`, `audio/score.py` and `audio/onsets.json`, the two ledgers on the author's disk (`tools/ledger.jsonl`, `audio/ledger.jsonl`), and the commit log of 2026-12-29; [docs/tutorial.md](docs/tutorial.md) names the file for each. The reference's numbers are from `教程.md` and `docs/general-workflow.md` in zahT3's *China* repository. The diagram is [docs/workflow.svg](docs/workflow.svg).
+The examples and numbers come from `cuts/cut.py`, `cuts/cut_r1.py`–`cuts/cut_r3.py`, `engine/lock.py` and `lock.json`, `engine/render.py`, `engine/titles.py`, `analysis/arccheck.py`, `audio/score.py` and `audio/onsets.json`, the two ledgers on the author's disk (`tools/ledger.jsonl`, `audio/ledger.jsonl`), and the commit log of 2026-12-29; [docs/tutorial.md](tutorial.md) names the file for each. The reference's numbers are from `教程.md` and `docs/general-workflow.md` in zahT3's *China* repository. The diagram is [docs/workflow.svg](workflow.svg).

@@ -2,6 +2,10 @@
 
 This repository holds the code, the prompts, the contact sheets and the documents. The generated material, the renders and the keys are not in git: `.gitignore` lists them, and a clone has none of them. All paths are relative to the repository root; sizes are those of the author's disk on 2026-12-30 and will differ elsewhere. How to rebuild the film is in [AGENTS.md](AGENTS.md); what each number cost is in [docs/workflow-log.md](docs/workflow-log.md) and in the two ledgers.
 
+## Working sheets and the first Blender scene
+
+Some documents and docstrings name measurement sheets that were not kept, such as `study/r3-review.md`, `study/motion-short.md`, `study/arccheck-full.jpg` and `study/text-variants.jpg`. They are outputs of the scripts in `analysis/`, not sources. `blender/hero.py`, the pottery bowl of the first pilot, is not here either: the bowl left the film in r2.
+
 ## Reference films
 
 The two launch films that *China* measured (Anthropic's Opus 5.5 and Fable 5.2) are copyrighted, and we never downloaded them. The repository holds only the numbers *China* published from them (`教程.md` §2 of the reference repository, quoted in [docs/tutorial.md](docs/tutorial.md)), no frame and no sound of either, and no measurement of our own of them.

@@ -1,10 +1,10 @@
 # Kako napraviti kratak film sa coding agentom: workflow filma *Srbija*
 
-Ovo je desetokoračni workflow autora zahT3 iz njegovog filma *China* (njegov `docs/general-workflow.md`), prepisan na osnovu onoga što se stvarno dešavalo dok je pravljen pilot filma *Srbija* 2026-12-29: 14 kadrova, 284 frejma, 11,83 s, 1920×1080 pri 24 fps (`cuts/cut_r3.py`, `out/r3-silent.mp4`). Koraci su poredani onim redom koji bi, gledano unazad, najmanje koštao, a ne uvek onim kojim smo ih zaista išli. Svaki korak se završava time šta je *Srbija* na tom mestu uradila, gde je zalutala i koliko ju je to koštalo; svaki broj je iz nekog fajla u ovom repou, a making-of sa svim izvorima je [docs/tutorial.md](docs/tutorial.md) (engleski). Engleska verzija: [docs/general-workflow.md](docs/general-workflow.md).
+Ovo je desetokoračni workflow autora zahT3 iz njegovog filma *China* (njegov `docs/general-workflow.md`), prepisan na osnovu onoga što se stvarno dešavalo dok je pravljen pilot filma *Srbija* 2026-12-29: 14 kadrova, 284 frejma, 11,83 s, 1920×1080 pri 24 fps (`cuts/cut_r3.py`, `out/r3-silent.mp4`). Koraci su poredani onim redom koji bi, gledano unazad, najmanje koštao, a ne uvek onim kojim smo ih zaista išli. Svaki korak se završava time šta je *Srbija* na tom mestu uradila, gde je zalutala i koliko ju je to koštalo; svaki broj je iz nekog fajla u ovom repou, a making-of sa svim izvorima je [docs/tutorial.md](tutorial.md) (engleski). Engleska verzija: [docs/general-workflow.md](general-workflow.md).
 
 Sve ovo dolazi iz jednog dana i pilota od 11,8 sekundi: jedan autor, jedan agent (Qoder), a ploče, klipove i snimke instrumenata prave generativni modeli. Za drugi film, dodajte ili izbacite korake po potrebi.
 
-![Pipeline filma Srbija: četrnaest faza u tri reda, Priprema, Izrada i Završetak, sa STOP tačkama gde autor sudi i alatima ispod svake faze](docs/workflow.svg)
+![Pipeline filma Srbija: četrnaest faza u tri reda, Priprema, Izrada i Završetak, sa STOP tačkama gde autor sudi i alatima ispod svake faze](workflow.svg)
 
 ## Ko šta radi
 
@@ -103,4 +103,4 @@ Ova su naša, prilagođena iz filma *China*; mogu direktno u uputstvo za agenta 
 
 ## Izvori
 
-Primeri i brojevi dolaze iz `cuts/cut.py`, `cuts/cut_r1.py`–`cuts/cut_r3.py`, `engine/lock.py` i `lock.json`, `engine/render.py`, `engine/titles.py`, `analysis/arccheck.py`, `audio/score.py` i `audio/onsets.json`, iz dve evidencije potrošnje na autorovom disku (`tools/ledger.jsonl`, `audio/ledger.jsonl`) i iz dnevnika komita od 2026-12-29; [docs/tutorial.md](docs/tutorial.md) imenuje fajl za svaki od njih. Brojevi iz reference su iz `教程.md` i `docs/general-workflow.md` u repou zahT3 za film *China*. Dijagram je [docs/workflow.svg](docs/workflow.svg).
+Primeri i brojevi dolaze iz `cuts/cut.py`, `cuts/cut_r1.py`–`cuts/cut_r3.py`, `engine/lock.py` i `lock.json`, `engine/render.py`, `engine/titles.py`, `analysis/arccheck.py`, `audio/score.py` i `audio/onsets.json`, iz dve evidencije potrošnje na autorovom disku (`tools/ledger.jsonl`, `audio/ledger.jsonl`) i iz dnevnika komita od 2026-12-29; [docs/tutorial.md](tutorial.md) imenuje fajl za svaki od njih. Brojevi iz reference su iz `教程.md` i `docs/general-workflow.md` u repou zahT3 za film *China*. Dijagram je [docs/workflow.svg](workflow.svg).
