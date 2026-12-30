@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Srbija: the pilot pipeline, stage by stage</title>
+<desc id="d">Fourteen stages in three rows, Prepare, Make and Finish, from keys and the cut table through plates, the lock, first frames, clips, retiming, code shots and the render, to arccheck, the score, the mux and the release. Red STOP bars mark where the author judges; the tools are named under each stage.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#6EA8FF"/></marker></defs>
+<rect width="1600" height="900" fill="#0F1420"/>
+<text x="40" y="52" font-size="32" fill="#EEF3FA" font-weight="700" text-anchor="start">Srbija: the pilot pipeline, stage by stage</text>
+<text x="40" y="84" font-size="20" fill="#A7B4C9" text-anchor="start">Keys to release in three rows, fourteen stages. Blue is the agent’s work; a red bar is a STOP where the author judges; the tools sit under each stage.</text>
+<text x="40" y="128" font-size="20" fill="#8FA3C4" font-weight="700" text-anchor="start">PREPARE</text>
+<text x="40" y="344" font-size="20" fill="#8FA3C4" font-weight="700" text-anchor="start">MAKE</text>
+<text x="40" y="560" font-size="20" fill="#8FA3C4" font-weight="700" text-anchor="start">FINISH</text>
+<rect x="40" y="140" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="62" cy="162" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="62" y="168" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">1</text>
+<text x="84" y="169" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Env + keys</text>
+<text x="54" y="202" font-size="18" fill="#A7B4C9" text-anchor="start">setup_wizard.sh → .env</text>
+<text x="54" y="225" font-size="18" fill="#A7B4C9" text-anchor="start">DASHSCOPE_API_KEY</text>
+<text x="54" y="248" font-size="18" fill="#A7B4C9" text-anchor="start">OPENROUTER_API_KEY</text>
+<text x="54" y="271" font-size="18" fill="#A7B4C9" text-anchor="start">uv venv, ffmpeg, Blender</text>
+<rect x="296" y="140" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="318" cy="162" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="318" y="168" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">2</text>
+<text x="340" y="169" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Cut table</text>
+<text x="310" y="202" font-size="18" fill="#A7B4C9" text-anchor="start">cut.py, frozen after r1</text>
+<text x="310" y="225" font-size="18" fill="#A7B4C9" text-anchor="start">cut_r1.py … cut_r3.py</text>
+<text x="310" y="248" font-size="18" fill="#A7B4C9" text-anchor="start">14 shots · 284 frames</text>
+<text x="310" y="271" font-size="18" fill="#A7B4C9" text-anchor="start">24 fps · hard cuts only</text>
+<rect x="552" y="140" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="574" cy="162" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="574" y="168" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">3</text>
+<text x="596" y="169" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Plates</text>
+<text x="566" y="202" font-size="18" fill="#A7B4C9" text-anchor="start">tools/dashscope.py image</text>
+<text x="566" y="225" font-size="18" fill="#A7B4C9" text-anchor="start">Qwen-Image 3.0 Pro</text>
+<text x="566" y="248" font-size="18" fill="#A7B4C9" text-anchor="start">$0.04 / $0.075 a plate</text>
+<circle cx="770" cy="162" r="12" fill="#F2C14E"/>
+<text x="770" y="168" font-size="18" fill="#1A1408" font-weight="700" text-anchor="middle">$</text>
+<path d="M552,266 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="566" y="287" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author approves</text>
+<rect x="808" y="140" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="830" cy="162" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="830" y="168" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">4</text>
+<text x="852" y="169" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Pick</text>
+<text x="822" y="202" font-size="18" fill="#A7B4C9" text-anchor="start">analysis/candidates.py</text>
+<text x="822" y="225" font-size="18" fill="#A7B4C9" text-anchor="start">study/candidates.jpg</text>
+<text x="822" y="248" font-size="18" fill="#A7B4C9" text-anchor="start">13 subjects × 2 = 26</text>
+<path d="M808,266 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="822" y="287" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author picks</text>
+<rect x="1064" y="140" width="496" height="156" rx="10" fill="#131A2B" stroke="#26324B" stroke-width="1.5"/>
+<text x="1080" y="170" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">The quote gate (AGENTS.md, rule 1)</text>
+<text x="1080" y="198" font-size="18" fill="#A7B4C9" text-anchor="start">quote is free and needs no key; image and video run</text>
+<text x="1080" y="221" font-size="18" fill="#A7B4C9" text-anchor="start">only with job names and --yes (tools/dashscope.py).</text>
+<text x="1080" y="244" font-size="18" fill="#A7B4C9" text-anchor="start">Lyria stops at its $3 cap (audio/lyria_request.py).</text>
+<text x="1080" y="267" font-size="18" fill="#A7B4C9" text-anchor="start">Spent on r1–r3: $4.86 — 30 plates, 5 clips, 22 takes.</text>
+<line x1="282" y1="218.0" x2="294" y2="218.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="538" y1="218.0" x2="550" y2="218.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="794" y1="218.0" x2="806" y2="218.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="40" y="356" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="62" cy="378" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="62" y="384" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">5</text>
+<text x="84" y="385" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Lock</text>
+<text x="54" y="418" font-size="18" fill="#A7B4C9" text-anchor="start">lock.py → lock.json</text>
+<text x="54" y="441" font-size="18" fill="#A7B4C9" text-anchor="start">LINE = 0.505</text>
+<text x="54" y="464" font-size="18" fill="#A7B4C9" text-anchor="start">HINT: sargan, studenica</text>
+<path d="M40,482 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="54" y="503" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author checks</text>
+<rect x="296" y="356" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="318" cy="378" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="318" y="384" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">6</text>
+<text x="340" y="385" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">First frames</text>
+<text x="310" y="418" font-size="18" fill="#A7B4C9" text-anchor="start">render.py --first</text>
+<text x="310" y="441" font-size="18" fill="#A7B4C9" text-anchor="start">gen/first/&lt;clip&gt;.png</text>
+<text x="310" y="464" font-size="18" fill="#A7B4C9" text-anchor="start">apex re-detected → dc</text>
+<path d="M296,482 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="310" y="503" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author checks</text>
+<rect x="552" y="356" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="574" cy="378" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="574" y="384" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">7</text>
+<text x="596" y="385" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Clips</text>
+<text x="566" y="418" font-size="18" fill="#A7B4C9" text-anchor="start">tools/dashscope.py video</text>
+<text x="566" y="441" font-size="18" fill="#A7B4C9" text-anchor="start">Wan 3.0 · 720P · 5 s</text>
+<text x="566" y="464" font-size="18" fill="#A7B4C9" text-anchor="start">$0.10 a second</text>
+<circle cx="770" cy="378" r="12" fill="#F2C14E"/>
+<text x="770" y="384" font-size="18" fill="#1A1408" font-weight="700" text-anchor="middle">$</text>
+<path d="M552,482 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="566" y="503" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author approves</text>
+<rect x="808" y="356" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="830" cy="378" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="830" y="384" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">8</text>
+<text x="852" y="385" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Retime</text>
+<text x="822" y="418" font-size="18" fill="#A7B4C9" text-anchor="start">retime.py &lt;clip&gt; 0 N -1</text>
+<text x="822" y="441" font-size="18" fill="#A7B4C9" text-anchor="start">30 → 24 fps, DIS flow</text>
+<text x="822" y="464" font-size="18" fill="#A7B4C9" text-anchor="start">cadence.py, clipcheck.py</text>
+<text x="822" y="487" font-size="18" fill="#A7B4C9" text-anchor="start">framefit.py → dy ramps</text>
+<rect x="1064" y="356" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="1086" cy="378" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="1086" y="384" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">9</text>
+<text x="1108" y="385" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Blender +</text>
+<text x="1108" y="408" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">code shots</text>
+<text x="1078" y="441" font-size="18" fill="#A7B4C9" text-anchor="start">blender/hero.py: the bowl</text>
+<text x="1078" y="464" font-size="18" fill="#A7B4C9" text-anchor="start">render_fx.py: water, gold,</text>
+<text x="1078" y="487" font-size="18" fill="#A7B4C9" text-anchor="start">steam, mist (embers off)</text>
+<rect x="1320" y="356" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="1342" cy="378" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="1342" y="384" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">10</text>
+<text x="1364" y="385" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Render</text>
+<text x="1334" y="418" font-size="18" fill="#A7B4C9" text-anchor="start">render.py --cut cut_r3</text>
+<text x="1334" y="441" font-size="18" fill="#A7B4C9" text-anchor="start">study/r3-sheet.jpg</text>
+<text x="1334" y="464" font-size="18" fill="#A7B4C9" text-anchor="start">out/r3-silent.mp4</text>
+<path d="M1320,482 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="1334" y="503" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author watches</text>
+<line x1="282" y1="434.0" x2="294" y2="434.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="538" y1="434.0" x2="550" y2="434.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="794" y1="434.0" x2="806" y2="434.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1050" y1="434.0" x2="1062" y2="434.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="1306" y1="434.0" x2="1318" y2="434.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="40" y="572" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="62" cy="594" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="62" y="600" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">11</text>
+<text x="84" y="601" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">arccheck</text>
+<text x="54" y="634" font-size="18" fill="#A7B4C9" text-anchor="start">render.py --nofx</text>
+<text x="54" y="657" font-size="18" fill="#A7B4C9" text-anchor="start">analysis/arccheck.py</text>
+<text x="54" y="680" font-size="18" fill="#A7B4C9" text-anchor="start">tune_dc.py proposes dc</text>
+<text x="54" y="703" font-size="18" fill="#A7B4C9" text-anchor="start">a FAIL → back to Render</text>
+<rect x="296" y="572" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="318" cy="594" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="318" y="600" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">12</text>
+<text x="340" y="601" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Score</text>
+<text x="310" y="634" font-size="18" fill="#A7B4C9" text-anchor="start">lyria_request.py → takes</text>
+<text x="310" y="657" font-size="18" fill="#A7B4C9" text-anchor="start">screen.py, fill_onsets.py</text>
+<text x="310" y="680" font-size="18" fill="#A7B4C9" text-anchor="start">score.py: 96 → 112 BPM</text>
+<circle cx="514" cy="594" r="12" fill="#F2C14E"/>
+<text x="514" y="600" font-size="18" fill="#1A1408" font-weight="700" text-anchor="middle">$</text>
+<path d="M296,698 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="310" y="719" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author listens</text>
+<rect x="552" y="572" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5"/>
+<circle cx="574" cy="594" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="574" y="600" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">13</text>
+<text x="596" y="601" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Mux</text>
+<text x="566" y="634" font-size="18" fill="#A7B4C9" text-anchor="start">ffmpeg -c:v copy</text>
+<text x="566" y="657" font-size="18" fill="#A7B4C9" text-anchor="start">aac 256k · −14.8 LUFS</text>
+<text x="566" y="680" font-size="18" fill="#A7B4C9" text-anchor="start">out/Srbija-r3.mp4</text>
+<text x="566" y="703" font-size="18" fill="#A7B4C9" text-anchor="start">ffprobe: 284 frames</text>
+<rect x="808" y="572" width="240" height="156" rx="10" fill="#171F33" stroke="#2C3A57" stroke-width="1.5" stroke-dasharray="7 5"/>
+<circle cx="830" cy="594" r="14" fill="#223052" stroke="#6EA8FF" stroke-width="1.5"/>
+<text x="830" y="600" font-size="18" fill="#6EA8FF" font-weight="700" text-anchor="middle">14</text>
+<text x="852" y="601" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Release</text>
+<text x="822" y="634" font-size="18" fill="#A7B4C9" text-anchor="start">export.sh r3</text>
+<text x="822" y="657" font-size="18" fill="#A7B4C9" text-anchor="start">release/ → GitHub</text>
+<text x="822" y="680" font-size="18" fill="#A7B4C9" text-anchor="start">docs/workflow-log.md</text>
+<path d="M808,698 h240 v20 a10,10 0 0 1 -10,10 h-220 a10,10 0 0 1 -10,-10 z" fill="#D9482B"/>
+<text x="822" y="719" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="start">STOP · author signs off</text>
+<rect x="1064" y="572" width="496" height="156" rx="10" fill="#131A2B" stroke="#26324B" stroke-width="1.5"/>
+<text x="1080" y="602" font-size="20" fill="#EEF3FA" font-weight="700" text-anchor="start">Acceptance: the agent measures</text>
+<text x="1080" y="630" font-size="18" fill="#A7B4C9" text-anchor="start">Every apex at 0.505 ± 0.01 (analysis/arccheck.py):</text>
+<text x="1080" y="653" font-size="18" fill="#A7B4C9" text-anchor="start">r1 and r2 pass 14/14; r3 13/14 — Kopaonik is open.</text>
+<text x="1080" y="676" font-size="18" fill="#A7B4C9" text-anchor="start">284 frames, 1920×1080, 24 fps;</text>
+<text x="1080" y="699" font-size="18" fill="#A7B4C9" text-anchor="start">−14.8 LUFS; true peak ≤ −1.3 dBTP.</text>
+<line x1="282" y1="650.0" x2="294" y2="650.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="538" y1="650.0" x2="550" y2="650.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="794" y1="650.0" x2="806" y2="650.0" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M928.0,296 V316 H160.0 V353" fill="none" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M1440.0,512 V532 H160.0 V569" fill="none" stroke="#6EA8FF" stroke-width="2.2" marker-end="url(#ah)"/>
+<circle cx="48" cy="760" r="8" fill="#6EA8FF"/>
+<text x="64" y="766" font-size="18" fill="#EEF3FA" text-anchor="start">the agent does it</text>
+<path d="M233.0,746 h58 v28 a6,6 0 0 1 -6,6 h-46 a6,6 0 0 1 -6,-6 z" fill="#D9482B"/>
+<text x="262.0" y="766" font-size="18" fill="#FFF4F0" font-weight="700" text-anchor="middle">STOP</text>
+<text x="303.0" y="766" font-size="18" fill="#EEF3FA" text-anchor="start">the author judges: approve, pick, check, watch, listen, sign off</text>
+<circle cx="841.0" cy="760" r="12" fill="#F2C14E"/>
+<text x="841.0" y="766" font-size="18" fill="#1A1408" font-weight="700" text-anchor="middle">$</text>
+<text x="861.0" y="766" font-size="18" fill="#EEF3FA" text-anchor="start">costs money</text>
+<rect x="1064" y="746" width="36" height="28" rx="6" fill="none" stroke="#2C3A57" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1112" y="766" font-size="18" fill="#EEF3FA" text-anchor="start">dashed: not done yet (Release)</text>
+<text x="40" y="808" font-size="18" fill="#A7B4C9" text-anchor="start">Loop: a failed measurement or a note from the author becomes the next cut table (cut_rN+1.py) and returns to Render — r1 → r2 → r3 so far.</text>
+<text x="40" y="838" font-size="18" fill="#A7B4C9" text-anchor="start">Sources: AGENTS.md (rules and pilot pipeline), docs/workflow-log.md, cut_r3.py. The ten-step method: general-workflow.md. Every number: docs/tutorial.md.</text>
+<line x1="40" y1="862" x2="1560" y2="862" stroke="#2C3A57" stroke-width="1"/>
+</svg>
