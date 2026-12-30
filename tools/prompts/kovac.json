@@ -1,0 +1,12 @@
+{
+ "kovac_a": {
+  "prompt": "Photograph of a Serbian village blacksmith at his forge at night, long lens: the glowing forge opening forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; the blacksmith is a distant silhouette at the anvil to the left, hammer raised; sparks rise from the anvil. Dark workshop, warm orange glow. Cinematic film still, 16:9, photorealistic, crisp edges. No faces, no text, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kovac_b": {
+  "prompt": "Photograph of a Serbian village blacksmith at his forge at night, long lens, straight on: the glowing forge opening is a single dominant convex curve, a wide round-topped arch of fire that spans the whole frame width from edge to edge, its highest point near the vertical centre of the image, unobstructed, its bright edge crisp; the blacksmith is a small distant silhouette at the anvil low at the left, hammer raised; sparks rise from the anvil. Dark workshop, warm orange glow. Cinematic film still, 16:9, photorealistic, crisp edges. No faces, no text, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ }
+}
