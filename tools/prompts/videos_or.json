@@ -1,0 +1,142 @@
+{
+ "uvac_wide": {
+  "prompt": "Slow aerial drift forward over the meanders; the river surface glitters, thin mist drifts across the bends; the camera is on a tripod-like stabiliser: no shake, no cuts, no morphing. Keep every detail of the first frame.",
+  "first": "gen/first/uvac_wide.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "uvac": {
+  "prompt": "The river flows slowly, light trails move along the water, mist drifts low over the bends; no camera movement, no cuts, no morphing. Keep every detail of the first frame.",
+  "first": "gen/first/uvac.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "sargan": {
+  "prompt": "The steam locomotive moves forward along the curve, thick white steam plumes backwards over the cars, the wheels turn, smoke drifts across the valley; the track, the loop and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/sargan.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "sava_dome": {
+  "prompt": "Clouds drift slowly behind the dome, a warm light sweeps across the copper roof, the cross glints; no camera movement, no cuts, no morphing. Keep every detail of the first frame.",
+  "first": "gen/first/sava_dome.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kalemegdan": {
+  "prompt": "The two rivers below flow and glitter, a boat passes on the water, flocks of birds cross the sky far away, clouds drift slowly behind the fortress walls; the walls, the monument and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing, no text.",
+  "first": "gen/first/kalemegdan.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "ajvar": {
+  "prompt": "Steam rises from the mound of roasted peppers, a hand turns the top peppers slowly; no faces, no camera movement, no cuts. Keep every detail of the first frame.",
+  "first": "gen/first/ajvar.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "fruska": {
+  "prompt": "Mist drifts through the vineyards, vine leaves flutter in the wind, the tiny figure on the ridge walks slowly; no camera movement, no cuts. Keep every detail of the first frame.",
+  "first": "gen/first/fruska.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "golubac": {
+  "prompt": "The Danube flows and glitters with golden light, flocks of birds cross the sunset sky, mist drifts along the river; the fortress, the hill and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing, no text.",
+  "first": "gen/first/golubac.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "studenica": {
+  "prompt": "Clouds drift quickly behind the white dome, a flock of birds crosses the golden sky, a warm light sweeps across the stone; the dome, the cross and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing, no text.",
+  "first": "gen/first/studenica.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kolo": {
+  "prompt": "The dancers in silhouette sway to the rhythm, hands joined, taking small slow steps, skirts moving; no faces, no camera movement, no cuts. Keep every detail of the first frame.",
+  "first": "gen/first/kolo.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "exit": {
+  "prompt": "The stage lights sweep slowly across the night sky, the crowd's lights twinkle, the Danube reflects the colours; no camera movement, no cuts. Keep every detail of the first frame.",
+  "first": "gen/first/exit.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "tara": {
+  "prompt": "Mist drifts quickly through the valley below the ridge, the pines on the ridge sway in the wind, the last light moves across the rock; the ridge, the treeline and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing, no text.",
+  "first": "gen/first/tara.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kopaonik": {
+  "prompt": "Mist drifts below the ridge, the last light moves on the peaks, the pines sway; no camera movement, no cuts. Keep every detail of the first frame.",
+  "first": "gen/first/kopaonik.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "petrovaradin": {
+  "prompt": "Flocks of birds cross the golden sky, the Danube below glitters and shimmers, a soft mist drifts along the river, the light on the fortress warms; the fortress, the clock tower and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing, no text.",
+  "first": "gen/first/petrovaradin.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "rakija2": {
+  "prompt": "Golden light glints slowly across the glass and the amber brandy, the liquid trembles almost imperceptibly, the bloom on the plums catches the light, fine dust drifts through the light; no camera movement, no cuts, no morphing. Keep every detail of the first frame.",
+  "first": "gen/first/rakija2.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "zezelj": {
+  "prompt": "The Danube flows with strong ripples and glittering reflections, a long barge passes slowly under the arches, birds cross the blue sky; the bridge, its arches and the camera stay perfectly still and keep their exact shape. Keep the first frame: no camera shake, no zoom, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/zezelj.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "tesla": {
+  "prompt": "The single bright electric arc flickers and dances between the toroid and the ground rod, but keeps its overall high arch shape, position and height; the faint violet plasma glow pulses softly, lighting the dark laboratory. The coil, the rod and the camera stay locked and still: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/tesla.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "derdap": {
+  "prompt": "Slow lateral drift along the cliff face: morning haze drifts slowly over the Danube far below, the water glitters, and thin mist slides between the crags. The forest, the ridge and its skyline stay perfectly still and crisp, keeping their exact shape. The sky is unchanged: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/derdap.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kosarka": {
+  "prompt": "The basketball hangs at the top of its glowing arc for a beat, then drops slowly toward the hoop; the luminous trail shimmers and follows the ball, the net sways as the ball nears it. The backboard, the court and the night sky stay perfectly still and keep their exact shape and position. Keep the first frame: no camera shake, no cuts, no morphing of structures, no text.",
+  "first": "gen/first/kosarka.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "rakija4": {
+  "prompt": "Golden light glints slowly across the glass and the amber brandy, tiny highlights drift on the liquid's surface, the window light breathes softly; the glass, the plums, the cloth and the table stay perfectly still. The camera does not move at all: no zoom, no push-in, no pan. Keep the exact framing of the first frame: no cuts, no morphing, no text.",
+  "first": "gen/first/rakija4.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ }
+}

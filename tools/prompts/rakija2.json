@@ -1,0 +1,12 @@
+{
+ "rakija2_a": {
+  "prompt": "Close-up photograph at eye level of a small glass of rakija, Serbian plum brandy, standing on an old dark oak table, the camera exactly at the height of the rim so that the far rim of the glass forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed. Amber brandy glows in low golden window light from the left; three dark blue plums with a pale bloom lie beside the glass on a coarse linen cloth; the background above the rim is a dark rustic wall in shadow. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "google/gemini-3-pro-image",
+  "size": "2048x1152"
+ },
+ "rakija2_b": {
+  "prompt": "Photograph of a čokanjčić, a traditional small Serbian brandy glass filled with amber rakija, seen straight on at rim level on a walnut table, framed so the glass's far rim is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; the rim catches a thin bright highlight. Behind the glass a dark blue dusk window; beside it plums and a sprig of plum leaves; the table reflects the glass. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "google/gemini-3-pro-image",
+  "size": "2048x1152"
+ }
+}

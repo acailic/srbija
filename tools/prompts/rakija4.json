@@ -1,0 +1,12 @@
+{
+ "rakija4_a": {
+  "prompt": "Wide eye-level photograph of a small traditional Serbian glass of rakija (plum brandy) standing on an old dark oak table in a village kitchen. The camera is exactly at the height of the glass's rim, far enough back that the whole glass is small: about one sixth of the frame width and two fifths of the frame height, with its rim at about 45% of the image height and its base well above the bottom edge, plenty of table and wall around it. The far rim of the glass is a single clear convex curve, the highest point of the glass, unobstructed. Blue plums on a linen cloth beside it, a dark stone wall behind, golden evening window light from the left. Photorealistic, 50 mm, no people, no text.",
+  "model": "google/gemini-3-pro-image",
+  "size": "2048x1152"
+ },
+ "rakija4_b": {
+  "prompt": "Photograph of a čokanjčić, a small Serbian brandy glass with amber rakija, on a long walnut table in an old kitchen, seen straight on at rim level from a few steps back: the glass is small in the frame, about a sixth of the width and two fifths of the height, centred, its rim at about 45% of the image height, the whole glass from rim to base visible with room under it. The far rim is a clear convex curve and the highest point of the glass. A few plums, a knife and a clay jug further away on the table, a stone wall and a window with golden light behind. Photorealistic, 35 mm, no people, no text.",
+  "model": "google/gemini-3-pro-image",
+  "size": "2048x1152"
+ }
+}

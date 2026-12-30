@@ -1,0 +1,21 @@
+# Python 3.11 is pinned (requires-python below). Not installed by pip: ffmpeg and
+# Blender 5.1.2 are external. See setup_wizard.sh.
+[project]
+name = "srbija"
+version = "0.1.0"
+description = "Remake of the workflow behind zahT3's 'China' promo film, for Serbia; stills and clips through Alibaba Cloud Model Studio and OpenRouter (tools/)."
+requires-python = "==3.11.*"
+dependencies = [
+  # Same pins as the reference requirements.txt (author's machine, 2026-12-04).
+  "numpy==2.4.4",
+  "opencv-python==5.0.0.93",
+  "pillow==12.2.0",
+  "scipy==1.17.1",
+  "librosa==0.11.0",
+  "matplotlib==3.10.8",
+  # HTTP for the generation tools (tools/dashscope.py, orvideo.py, orimage.py).
+  "requests",
+]
+
+[tool.uv]
+package = false
