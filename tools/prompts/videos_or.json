@@ -1,0 +1,142 @@
+{
+ "uvac_wide": {
+  "prompt": "From the first frame, low fog drifts gently between the forested headlands while the skyline stays perfectly still and crisp; nothing else moves. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/uvac_wide.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "uvac": {
+  "prompt": "From the first frame, thin mist slips laterally across the middle river bend while delicate ripples move on the water; the cliffs and the dawn reflections stay exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/uvac.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "sargan": {
+  "prompt": "From the first frame, the black locomotive advances slightly along the existing curved track and white steam curls up and to the right; the viaduct geometry and the rails keep their exact shape, and the steam never obscures the engine. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/sargan.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "sava_dome": {
+  "prompt": "From the first frame, a warm glint travels slowly across the gold cross; the dome and everything else in frame stay perfectly still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/sava_dome.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kalemegdan": {
+  "prompt": "From the first frame, amber reflections tremble in the thin strip of water at the bottom of the frame while the blue-hour monument on its central pillar above the rampart stays absolutely steady, its lights unmoved. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/kalemegdan.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "ajvar": {
+  "prompt": "From the first frame, faint heat vapor rises steadily above the red roasted peppers; no hand or face appears and nothing else in frame moves. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/ajvar.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "fruska": {
+  "prompt": "From the first frame, the tiny silhouette strides to the right along the vineyard crest at a steady pace; the vine rows and the horizon stay exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no faces, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/fruska.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "golubac": {
+  "prompt": "From the first frame, golden clouds drift behind the silhouetted row of towers, the spacing between the towers preserved exactly; the river below stays calm, and no birds appear. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/golubac.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "studenica": {
+  "prompt": "From the first frame, a soft cloud passes behind the white stone dome while the small cross stays steady and the stone keeps its exact shape. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/studenica.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kolo": {
+  "prompt": "From the first frame, the linked distant silhouettes perform a short synchronized side step in place, settling their weight with each step; hands stay linked, the number of dancers is unchanged, their shoes stay on the ridge and the cloth moves naturally, with no faces. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/kolo.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "exit": {
+  "prompt": "From the first frame, a gentle pulse of light travels along the fixed luminous arc above the stage; the arc keeps its exact shape and position and everything else stays still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/exit.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "tara": {
+  "prompt": "From the first frame, a subtle coordinated stir of wind moves through the pine crowns while the trunks and the skyline stay stable; the golden rocky summit stays sharp and the pale sky above stays unbroken and empty. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/tara.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kopaonik": {
+  "prompt": "From the first frame, warm grazing light glides slowly across the facets of the rugged peak; the rock keeps its exact shape and the dark blue sky stays clear and empty. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/kopaonik.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "petrovaradin": {
+  "prompt": "From the first frame, high thin clouds drift behind the clock tower and gentle reflections ripple at the very bottom of the frame; the tower and the rampart stay absolutely still, and the sky to the left of the clock stays clear and empty. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/petrovaradin.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "rakija2": {
+  "prompt": "From the first frame, in this close view of the stationary rim only a soft glint moves, playing slowly over the amber liquid; the rim and everything else stay perfectly still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/rakija2.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "zezelj": {
+  "prompt": "From the first frame, a soft glint travels along the upper steel edge toward the crest; the twin steel arches, their vertical cables and the river below stay exactly as framed; no barge or birds appear. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/zezelj.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "tesla": {
+  "prompt": "From the first frame, a continuous violet filament stays lit between its fixed endpoints while fine branching glimmers flicker along it; the main arc remains lit at the same height for the whole shot, with no flashes. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/tesla.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "derdap": {
+  "prompt": "From the first frame, a slight wind moves through the crowns of the forest on the limestone cliff; the cliff face, the forest mass and the skyline stay exactly as framed, and the river far below stays calm. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/derdap.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "kosarka": {
+  "prompt": "From the first frame, the single spinning ball moves right in slow motion along its existing faint trail toward the hoop, its path clear over the first second; the net stays still until contact, and the backboard and the court keep their exact shape and position. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/kosarka.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ },
+ "rakija4": {
+  "prompt": "From the first frame, a narrow window reflection travels gently over the amber liquid and the curved glass; the whole glass and its foot stay in frame, and the plums, the cloth and the stem stay perfectly still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/rakija4.png",
+  "model": "google/veo-3.1-lite",
+  "duration": 4,
+  "resolution": "720p"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "gracanica_a": {
+  "prompt": "Long-lens photograph of the Gračanica monastery church at evening, framed close on its stone dome against a deep blue twilight sky. The dome's rounded roof forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a small cross rising only a little above it; as much picture above the curve as below it. Above, clear deep blue sky; below, the warm lit drum with narrow arched windows. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no birds, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "gracanica_b": {
+  "prompt": "Photograph of the Gračanica monastery church at dusk from the meadow before it, a long lens flattening the view so the Byzantine dome fills the frame. Its dark slate roof is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a thin cross at the summit; as much picture above the curve as below it. Above, a deep indigo sky; below, pale stone walls and one warm lit window. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no birds, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "drina_a": {
+  "prompt": "Long-lens photograph of the wooden house on the rock in the Drina river at Bajina Bašta, at dawn. The rock rises from the water in a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, its broad sunlit top the curve, the small house rising only a little above it; as much picture above the curve as below it. Thin mist on the water below; above, luminous fog and pale sky. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no boats, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "drina_b": {
+  "prompt": "Photograph of the house on the rock in the Drina at dawn, long lens from across the water, the rock filling the frame. Its broad sunlit top is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, the little cabin on the summit rising only a little above it; as much picture above the curve as below it. Below, dark rock, mist and water; above, a pale gold sky. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no boats, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kalemegdan_a": {
+  "prompt": "Golden-hour photograph of the Kalemegdan ramparts, long lens from the river. The fortress hill with its upper wall rises as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a dark silhouette; as much picture above the curve as below it. At the apex the Pobednik monument, a tiny silhouette on its column, rises only a little above the wall. Above, a warm sky; below, lower terraces and the confluence. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No boats, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kalemegdan_b": {
+  "prompt": "Blue-hour photograph of the Kalemegdan walls above the Sava confluence, long lens. The rampart line, a dark brick silhouette, sweeps across the frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. The Pobednik statue, a tiny figure on its column, rises only a little above the wall. Above, a luminous blue sky; below, warm lit walls and dark water. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No boats, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "avala_a": {
+  "prompt": "Dawn photograph of Avala hill, long lens from across the plain. One rounded hill fills the frame; its treed skyline forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. On the summit the Avala tower, slender with its antenna, rises only a little above the curve, a silhouette. Above, a soft rose sky with mist; below, dark slopes and fog. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "avala_b": {
+  "prompt": "Photograph of the Avala tower at sunrise, long lens, the hill filling the frame. The hill's rounded crest, a smooth line of trees, is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. On the apex the tower rises, a pale silhouette with its antenna, only a little above the curve. Above, a pale gold sky; below, mist in the valleys. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No buildings, no people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "guca_a": {
+  "prompt": "Photograph at the Guča trumpet festival at sunset: one trumpet raised against the low sun, in pure silhouette. The flared bell points up toward the camera, so its round rim reads as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. Above, the orange sun disc in warm haze; below, the dark silhouette of the trumpet and the player's raised arm, no face visible. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "guca_b": {
+  "prompt": "Long-lens photograph of a trumpet raised against the setting sun at Guča, a silhouette, framed close: the bell's rim is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, the bell's shadow filling the lower half; as much picture above the curve as below it. The sun sits just above the curve in gold haze; valves and tubing hang below the bell as dark lines. Only silhouettes, no face. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kolo_a": {
+  "prompt": "Dusk photograph of a kolo danced on a hilltop, seen from far below, long lens: a row of dancers in silhouette, hands joined. The line of their joined hands and shoulders forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a smooth arc rising in the middle; as much picture above the curve as below it. Above, a deep orange sky; below, dark grass. Only distant silhouettes. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "kolo_b": {
+  "prompt": "Photograph of a kolo on a rounded hilltop at dusk, long lens from the side, so crest and dancers read as one silhouette. The crest, lined with small figures holding hands, forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. The dancers rise only a little above the curve, arms linked. Above, an amber sky; below, the dark slope. Only distant silhouettes. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "exit_a": {
+  "prompt": "Night photograph from the Petrovaradin fortress over the Danube: the EXIT festival's stage lights sweep over the river. One arch of white and magenta spotlights bends over the water as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a clean band of light; as much picture above the curve as below it. Above, black night; below, the dark Danube with long reflections and faint smoke. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "exit_b": {
+  "prompt": "Long-exposure night photograph of the EXIT festival stage lights over the Danube, from the Petrovaradin walls. A single arch of laser light, cool blue and white, spans the frame as a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: one thin sharp band, no second arch; as much picture above the curve as below it. Above, the deep blue night; below, the dark river with soft red and gold reflections. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "sunflower_a": {
+  "prompt": "Close photograph of one sunflower head backlit by the low evening sun. The head fills the frame, wider than the picture: the upper rim of the dark disc, ringed by petals, is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. Above, a golden sky, light flaring through the petals; below, the seed disc in shadow, rim-lit along its edge. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "sunflower_b": {
+  "prompt": "Photograph of a sunflower head at golden hour, seen from below so its face is a dark silhouette against the sky. The head's rim, a crisp circle of bright petals, forms a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, its sides running off the frame; as much picture above the curve as below it. Above, a warm amber sky in haze; below, the shaded disc, stem and blurred field. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "rakija_a": {
+  "prompt": "Close photograph of a glass of rakija and dark plums on a wooden table, lit by one window. Framed so the glass fills the frame: its round rim, a bright ellipse of glass, is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. Above, the shadowed wall of a village room; below, the amber brandy glowing and the plums beside it. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "rakija_b": {
+  "prompt": "Photograph of a tulip glass of rakija on an oak table at dusk, a low camera, the rim against soft window light. The glass's rim, a thin bright curve, is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, its sides running off the frame; as much picture above the curve as below it. Above, a dim blue-grey wall; below, the golden brandy, the glass and a few plums. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "cilim_a": {
+  "prompt": "Close photograph of a Pirot ćilim, a Serbian wool carpet, under soft window light. One great medallion fills the frame, its top edge a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a crisp edge in red, black and ivory geometric ornament, its sides running off the frame; as much picture above the curve as below it. Above, the dark blue carpet field with small motifs; below, the rich medallion pattern. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "cilim_b": {
+  "prompt": "Photograph of a Pirot ćilim, the woven wool filling the frame under raking light. A medallion in red, navy and cream sits low, only its upper half seen: its top edge is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a band of ornament following the curve; as much picture above the curve as below it. Above, the dark carpet ground with tiny diamonds; below, the dense medallion. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "loncar_a": {
+  "prompt": "Close photograph of a Zlakusa potter's hands shaping a clay bowl on the wheel, only hands, wrists and clay in the frame. The wet grey clay rises in the middle: its shoulder, where the wall curves over toward the rim, is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. Above, the dark blurred workshop; below, the bowl, hands dark with slip and the wheel. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "loncar_b": {
+  "prompt": "Photograph of a potter's hands at the wheel in a dark Zlakusa workshop, framed close on the clay. The bowl's shoulder, a smooth wall of wet clay, fills the frame: its curved top is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, the rim running off the sides of the frame; as much picture above the curve as below it. Above, the dark blurred workshop; below, the glistening clay and two cupped hands. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "motor_a": {
+  "prompt": "Long-lens photograph of Tesla's induction motor in a museum, a dark iron machine of the 1880s on a plinth, one spotlight. The motor fills the frame: the top of its cylindrical casing and rounded ends form a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a crisp edge of black iron; as much picture above the curve as below it. Above, a dim grey wall; below, the cast iron body and base. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "motor_b": {
+  "prompt": "Photograph of Tesla's induction motor in the Nikola Tesla Museum, low angle, long lens, against a dark background. Its casing, a long black iron drum with rounded ends, fills the frame; the top edge is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. Above, the near-black wall, a soft pool of light; below, polished iron, copper windings and the plinth. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "tenis_a": {
+  "prompt": "Dusk photograph of an empty clay court from behind the baseline, long lens, a band of wet orange. A tennis ball has left a faint pale trail across the sky: it is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a thin smooth arc from low left to low right; as much picture above the curve as below it. Above, a violet sky; below, the net and court in silhouette. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "tenis_b": {
+  "prompt": "Photograph of a tennis ball's flight over a clay court at dusk, a long exposure: the ball has drawn one faint glowing yellow arc, a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, with the ball itself at the apex; as much picture above the curve as below it. Above, a deep blue evening sky; below, the silhouette of court and net, the clay catching the last red light. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "orao_a": {
+  "prompt": "Photograph of a griffon vulture gliding over the Uvac meanders, seen from the canyon rim, a dark silhouette against pale water and mist. The vulture's spread wings form a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed: a smooth shallow arc from wingtip to wingtip; as much picture above the curve as below it. Above, a soft grey-blue sky in haze; below, the winding river and cliffs. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "orao_b": {
+  "prompt": "Long-lens photograph of a griffon vulture over the Uvac gorge, the bird large in the frame, wings in a shallow glide. The top edge of its wings, wingtip to wingtip, is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, the tips reaching the frame edges; as much picture above the curve as below it. Above, a luminous pale sky in mist; below, the dark body and the meandering river far below. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No people, no text, no letters, no logos, no watermarks, no faces.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "rafting_a": {
+  "prompt": "Photograph of a raft on the Drina, long lens from the bank as it hits a wave. The bow wave rises in a crest of spray: its top is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed, a smooth arc of foam; as much picture above the curve as below it. Above, a dark forested bank in mist; below, churning water, the orange raft and paddlers from behind, in helmets and life jackets. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ },
+ "rafting_b": {
+  "prompt": "Long-lens photograph of a raft on the Drina charging through a wave, spray flying, from low on the water. The wave's crest, a curling wall of white foam, fills the frame; its top edge is a single dominant convex curve spanning most of the frame width, its highest point near the vertical centre of the image, unobstructed; as much picture above the curve as below it. Above, dark pines in rain mist; below, green water, the raft's bow and paddlers from behind, in helmets and life jackets. A cinematic film still, 16:9, photorealistic, natural light, high dynamic range, crisp edges. No faces, no text, no letters, no logos, no watermarks.",
+  "model": "qwen-image",
+  "size": "2000x1125"
+ }
+}

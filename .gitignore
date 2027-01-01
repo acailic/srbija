@@ -1,0 +1,44 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# generated assets (regenerate with tools/ — see AGENTS.md); the dirs themselves stay via .gitkeep
+plates*/
+gen/first/*
+!gen/first/.gitkeep
+gen/video/*
+!gen/video/.gitkeep
+gen/retimed/*
+!gen/retimed/.gitkeep
+gen/audio/*
+!gen/audio/.gitkeep
+gen/wash/*
+!gen/wash/.gitkeep
+audio/*.wav
+audio/*.mp3
+blender/*_frames/
+blender/*_tex.png
+out/*
+!out/.gitkeep
+dl/
+
+.DS_Store
+
+# release files go to a GitHub Release, not to git
+release/
+.aider*
+
+# regenerated check sheets stay local; a sheet that documents a decision is added with git add -f
+study/arccheck-*.jpg
+study/clip-*.jpg
+study/readability-*.jpg
+study/*-sheet.jpg
+study/place-*.jpg
+study/takes-*.jpg
+study/_*.jpg
+study/final-text.jpg
+study/pre-posle-local.jpg

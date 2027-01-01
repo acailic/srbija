@@ -1,0 +1,72 @@
+{
+ "zezelj": {
+  "prompt": "From the first frame, a soft glint travels along the upper steel edge toward the crest; the twin steel arches, their vertical cables and the river below stay exactly as framed; no barge or birds appear. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/zezelj.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "tesla": {
+  "prompt": "From the first frame, a continuous violet filament stays lit between its fixed endpoints while fine branching glimmers flicker along it; the main arc remains lit at the same height for the whole shot, with no flashes. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/tesla.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "derdap": {
+  "prompt": "From the first frame, a slight wind moves through the crowns of the forest on the limestone cliff; the cliff face, the forest mass and the skyline stay exactly as framed, and the river far below stays calm. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/derdap.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "confluence": {
+  "prompt": "From the first frame, ripples run along the existing seam between the two currents, each water surface moving gently on its own side; the wooded bank stays fixed and exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/confluence.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "plain": {
+  "prompt": "From the first frame, a synchronized breeze ripples through the wheat and the sunflower heads, swaying them gently together; the ridge and the horizon stay perfectly still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/plain.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "drina": {
+  "prompt": "From the first frame, pale mist drifts slowly around the dark rock and the hut on it; the hut, the rock and the still water stay exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/drina.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "loncar": {
+  "prompt": "From the first frame, the clay bowl rotates on the wheel with wet highlights circling it; the existing fingers at the edges stay in place, and no new hands or faces appear. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/loncar.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "orao": {
+  "prompt": "From the first frame, the gliding silhouette holds its course with subtle motion in its flight feathers; the background stays exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/orao.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "kolo": {
+  "prompt": "From the first frame, the linked distant silhouettes perform a short synchronized side step in place, settling their weight with each step; hands stay linked, the number of dancers is unchanged, their shoes stay on the ridge and the cloth moves naturally, with no faces. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/kolo.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ },
+ "exit": {
+  "prompt": "From the first frame, a gentle pulse of light travels along the fixed luminous arc above the stage; the arc keeps its exact shape and position and everything else stays still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+  "first": "gen/first/exit.png",
+  "model": "wan3.0-video",
+  "duration": 5,
+  "resolution": "720p"
+ }
+}

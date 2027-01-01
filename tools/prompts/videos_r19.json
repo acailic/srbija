@@ -1,0 +1,58 @@
+{
+  "r19_kosarka": {
+    "prompt": "From the first frame, the single spinning basketball leaves its position at once and travels right along its faint white trail toward the hoop, passing through the net within the first half second; the net sways and settles as the ball drops through, while the rim, the backboard, the court and the skyline of buildings keep their exact shape and position. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+    "first": "gen/first/r17_kosarka.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_tara": {
+    "prompt": "From the first frame, low mist glides steadily between the pines along the ridge and the crowns sway visibly in the same wind; the ridge, the rocky summit and the tree line keep their exact shape and place, the trunks stay rooted, and the pale sky above stays unbroken and empty. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+    "first": "gen/first/r17_tara.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_zezelj": {
+    "prompt": "From the first frame, the river below the deck flows visibly and a small dark boat glides along it from left to right, passing behind the piers under the deck; the twin steel arches, their vertical cables and the deck keep their exact shape and position, the blue sky stays clear, and no birds appear. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no other new objects.",
+    "first": "gen/first/r17_zezelj.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_studenica": {
+    "prompt": "From the first frame, fast thin clouds stream behind the white stone dome and a small flock of birds crosses the amber sky above it; the dome and the small cross keep their exact shape and place and the stone stays sharp. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no other new objects.",
+    "first": "gen/first/r17_studenica.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_rakija4": {
+    "prompt": "From the first frame, the amber rakija ripples visibly, small waves crossing its surface, while a band of window light travels across the tabletop and over the curved glass; the rim and the whole glass with its foot keep their exact shape and place in frame, and the plums, the cloth, the stem and the stone wall stay perfectly still. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+    "first": "gen/first/r17_rakija4.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_uvac": {
+    "prompt": "From the first frame, thick mist flows visibly along the river, drifting down the bends between the rocky headlands; the cliffs, the forested headlands and the dawn reflections stay exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+    "first": "gen/first/r17_uvac.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_uvac2": {
+    "prompt": "From the first frame, thick mist rolls fast along the river, its banks and tongues visibly changing shape from moment to moment as it streams down the bends between the rocky headlands; the cliffs, the forested headlands and the dawn reflections stay exactly as framed. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no new objects.",
+    "first": "gen/first/r17_uvac.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  },
+  "r19_zezelj2": {
+    "prompt": "From the first frame, the river below the deck flows visibly and a small dark boat is already on the water in the first frame, gliding along it from left to right from the very first moments and passing behind the piers under the deck; the twin steel arches, their vertical cables and the deck keep their exact shape and position, the blue sky stays clear, and no birds appear. Locked-off tripod take: stable framing, focus and exposure; no camera movement, no zoom, no cuts, no text or overlays, no morphing, no other new objects.",
+    "first": "gen/first/r17_zezelj.png",
+    "model": "google/veo-3.1-lite",
+    "duration": 4,
+    "resolution": "720p"
+  }
+}
